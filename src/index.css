@@ -9,7 +9,16 @@
 }
 
 
-
+@layer base {
+  html, body, #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
 
 /* HTML: <div class="loader"></div> */
 .loader {

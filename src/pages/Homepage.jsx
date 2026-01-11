@@ -68,7 +68,7 @@ else{
 
 }
   return (
-    <div className="min-h-screen bg-linear-to-tr from-[#1e102a] to-[#400177] w-[100] pt-[100px] relative pb-[300px]">
+    <div className="min-h-screen bg-linear-to-tr from-[#1e102a] to-[#400177] w-full pt-[100px] relative pb-[300px]">
       <div className=' flex justify-center items-center flex-col '>
         <div className=' text-[60px] font-lexend animate-pulse bg-gradient-to-r from-[#e160e6] via-[#d012d7] to-[#f128ff] bg-clip-text text-transparent font-bold    drop-shadow-[0_0_10px_rgba(59,130,246,0.8)] shadow-[#000000]'>
           Films<span className=''>Zo</span>
